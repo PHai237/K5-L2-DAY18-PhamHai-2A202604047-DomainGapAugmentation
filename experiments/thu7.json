@@ -1,0 +1,18 @@
+{
+  "note": "Tang do phan giai dau vao len 640 de kiem tra kha nang phat hien vat the nho.",
+  "real": 3,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

@@ -1,0 +1,85 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Tang tan suat anh that de giam anh huong cua domain gap, giu nguyen augmentation cua thu4.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 79,
+  "labels": "74f79481fc70",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 13,
+        "fp": 15,
+        "ap50": 52.3,
+        "recall": 54.2,
+        "precision": 46.4
+      },
+      "car": {
+        "support": 103,
+        "tp": 64,
+        "fp": 15,
+        "ap50": 68.6,
+        "recall": 62.1,
+        "precision": 81.0
+      },
+      "all": {
+        "support": 127,
+        "tp": 77,
+        "fp": 30,
+        "ap50": 60.4,
+        "recall": 60.6,
+        "precision": 72.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

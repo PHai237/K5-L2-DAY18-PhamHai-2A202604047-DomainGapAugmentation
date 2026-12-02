@@ -1,0 +1,18 @@
+{
+  "note": "Thu Copy-Paste person tren anh that de tang so nguoi di bo trong du lieu train.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

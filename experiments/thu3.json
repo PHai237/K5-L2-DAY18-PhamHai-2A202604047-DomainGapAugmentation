@@ -1,0 +1,14 @@
+{
+  "note": "Thu lat ngang anh de tang da dang vi tri vat the va goc nhin.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
